@@ -1,7 +1,8 @@
 var CFG={EMAIL:"billionaireevangelist@gmail.com",WHATSAPP:"2348110665294",PRAYER_GROUP:""};
 /* ADMIN: edit the two lists below. Dates stay "To be announced" until confirmed. */
 var EVENTS=[
- {cat:"Prayer",title:"When Entrepreneurs Pray",date:"Mondays & Thursdays, 12AM, on WhatsApp",text:"Join Christian entrepreneurs in prayer for your business.",cta:"Register",href:"when-entrepreneurs-pray.html#join"},
+  {cat:"Prayer",title:"When Entrepreneurs Pray",date:"Thursdays, 12AM, on WhatsApp",text:"Join Christian entrepreneurs in prayer for your business.",cta:"Register",href:"when-entrepreneurs-pray.html#join"},
+ {cat:"Summit",title:"WEP Platform Summit",date:"First and third Saturday of every month",text:"The summit of the When Entrepreneurs Pray platform.",cta:"Join",href:"when-entrepreneurs-pray.html#join"},
  {cat:"Entrepreneurship",title:"The Gathering of Christian Entrepreneurs",date:"Date: To be announced",text:"Teaching, networking, and Kingdom business education.",cta:"Register",href:"the-gathering.html#register"},
  {cat:"Humanitarian",title:"Community Outreach",date:"Date: To be announced",text:"Charity and humanitarian support through the Foundation.",cta:"Get Involved",href:"foundation.html#support"}
 ];
