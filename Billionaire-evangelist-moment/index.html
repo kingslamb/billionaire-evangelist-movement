@@ -176,13 +176,13 @@ menu.addEventListener("click",function(e){if(e.target.tagName==="A")menu.classLi
 
 /* Admin: edit this list to add events. Dates stay "To be announced" until confirmed. */
 var EVENTS=[
-  {cat:"Prayer",title:"When Entrepreneurs Pray",date:"Thursdays, 12AM, on WhatsApp",text:"Join Christian entrepreneurs in prayer for your business.",cta:"Register"},
- {cat:"Summit",title:"WEP Platform Summit",date:"First and third Saturday of every month",text:"The summit of the When Entrepreneurs Pray platform.",cta:"Join"},
+   {cat:"Prayer",title:"When Entrepreneurs Pray",date:"Thursdays, 12AM, on WhatsApp",text:"Join Christian entrepreneurs in prayer for your business.",cta:"Join",href:"when-entrepreneurs-pray.html#join"},
+  {cat:"Summit",title:"WEP Platform Summit",date:"First and third Saturday of every month",text:"The summit of the When Entrepreneurs Pray platform.",cta:"Join",href:"when-entrepreneurs-pray.html#join"},
  {cat:"Entrepreneurship",title:"The Gathering of Christian Entrepreneurs",date:"Date: To be announced",text:"Teaching, networking, and Kingdom business education.",cta:"Register"},
  {cat:"Humanitarian",title:"Community Outreach",date:"Date: To be announced",text:"Charity and humanitarian support through the Foundation.",cta:"Get Involved"}
 ];
 document.getElementById("ev-grid").innerHTML=EVENTS.map(function(e){
- return '<div class="ev rv"><span class="tag">'+e.cat+'</span><h3>'+e.title+'</h3><div class="date">'+e.date+'</div><p>'+e.text+'</p><a class="btn sm" style="align-self:flex-start" href="mailto:billionaireevangelist@gmail.com?subject='+encodeURIComponent(e.title)+'">'+e.cta+'</a></div>';
+ return '<div class="ev rv"><span class="tag">'+e.cat+'</span><h3>'+e.title+'</h3><div class="date">'+e.date+'</div><p>'+e.text+'</p><a class="btn sm" style="align-self:flex-start" href="'+(e.href||'mailto:billionaireevangelist@gmail.com?subject='+encodeURIComponent(e.title))+'">'+e.cta+'</a></div>';
 }).join("");
 
 var els=document.querySelectorAll(".rv");
